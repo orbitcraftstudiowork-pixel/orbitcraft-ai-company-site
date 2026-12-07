@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Live site: https://orbitcraftstudiowork-pixel.github.io/orbitcraft-ai-company-site/
